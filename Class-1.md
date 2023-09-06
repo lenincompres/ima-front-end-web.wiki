@@ -16,8 +16,6 @@ Go over syllabus & class requirements. This is a contract between students + pro
 
 # Part 2
 
-Any remaining policy/syllabus/schedule questions
-
 ## HTML
 
 * [Meta tags](https://www.w3schools.com/tags/tag_meta.asp)
