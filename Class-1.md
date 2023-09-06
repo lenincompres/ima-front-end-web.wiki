@@ -59,9 +59,7 @@ Work with a partner and create a new pen at [Codepen](https://codepen.io/pen/) A
 
 ### Watch:
 * [Andrew Blum - What Is The Internet Really?](https://www.ted.com/talks/andrew_blum_what_is_the_internet_really)
-* [Don't Fear the Internet pt 2](http://www.dontfeartheinternet.com/02-html/)
-* [Don't Fear the Internet pt 3](http://www.dontfeartheinternet.com/03-the-browser/)
-* [Don't Fear the Internet pt 4](http://www.dontfeartheinternet.com/04-from-scratch/) Note: the text editors mentioned in this are outdated
+* [Don't Fear the Internet pt 1 - 4](http://www.dontfeartheinternet.com/)Note: the text editors mentioned in pt 4 are outdated
 
 ### Review:
 * [What's In An HTTP Request](http://rve.org.uk/dumprequest)
