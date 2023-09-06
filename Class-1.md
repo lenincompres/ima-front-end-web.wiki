@@ -56,7 +56,6 @@ Work with a partner and create a new pen at [Codepen](https://codepen.io/pen/) A
   * Sign up for our class's [Slack group](https://join.slack.com/t/imatopicsinfrontend/shared_invite/enQtOTIzOTI4Njc0NTAwLWNiNTk5ZDVkZDY5MzE0MzMyZWFkNDgwODhkYWQ2NjI1Mzk4ZjZhYzJiY2QzZGE1NGJlMmE4NWY4MDdhNjk2ZWQ)
 * Download a code editor of your choice (Visual Studio Code, Atom, Brackets.io, etc)
   * In your code editor, create a new file named index.html. Take the code you created in class and copy and paste it into this file. Using [this as an example](https://codepen.io/callihiggins/pen/jOEjrPQ), add a Nav bar to your page that makes sense with the context of your restaurant's page. At the moment, it will just look like a bulleted list- thats ok! We'll make it look like a nav bar next week with css. Turn in this file in via NYU classes.
-  * Have you done an intro to HTML learning log yet? If not, now is a great time to get your feet wet with basic tags. The [day1 folder](https://github.com/IDMNYU/DM-UY-2193-B/tree/master/01_jan29_day1) has some suggestions, but feel free to find your own.
 
 ## Additional Resources:
 
