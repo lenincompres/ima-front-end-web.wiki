@@ -56,13 +56,13 @@ Work with a partner and create a new pen at [Codepen](https://codepen.io/pen/) A
   * Sign up for our class's [Slack group](https://join.slack.com/t/imatopicsinfrontend/shared_invite/enQtOTIzOTI4Njc0NTAwLWNiNTk5ZDVkZDY5MzE0MzMyZWFkNDgwODhkYWQ2NjI1Mzk4ZjZhYzJiY2QzZGE1NGJlMmE4NWY4MDdhNjk2ZWQ)
 
 ## Additional Resources:
-[Andrew Blum - What Is The Internet Really?](https://www.ted.com/talks/andrew_blum_what_is_the_internet_really)
-[What's In An HTTP Request](http://rve.org.uk/dumprequest)
+* [Andrew Blum - What Is The Internet Really?](https://www.ted.com/talks/andrew_blum_what_is_the_internet_really)
+* [What's In An HTTP Request](http://rve.org.uk/dumprequest)
 
 ### Watch:
-[Don't Fear the Internet pt 2](http://www.dontfeartheinternet.com/02-html/)
-[Don't Fear the Internet pt 3](http://www.dontfeartheinternet.com/03-the-browser/)
-[Don't Fear the Internet pt 4](http://www.dontfeartheinternet.com/04-from-scratch/) Note: the text editors mentioned in this are outdated
+* [Don't Fear the Internet pt 2](http://www.dontfeartheinternet.com/02-html/)
+* [Don't Fear the Internet pt 3](http://www.dontfeartheinternet.com/03-the-browser/)
+* [Don't Fear the Internet pt 4](http://www.dontfeartheinternet.com/04-from-scratch/) Note: the text editors mentioned in this are outdated
 
 ### Review:
 * [HTML Boilerplate](https://github.com/callihiggins/IMA-FE/tree/master/02_jan30_day2/HTML_Boilerplate)
