@@ -4,13 +4,13 @@
 
 Go over syllabus & class requirements. This is a contract between students + professor, so it is important we're all on the same page!
 
-## Learning Goals:
+## Learning Goals
 
 * Why am I in this class? Why NOW?
 * What do I hope I will learn? What are my goals?
 * What content do I think will help me accomplish my learning goals?
 
-## What is Web Development?
+## Lecture: What is Web Development?
 
 [Slides from today](https://docs.google.com/presentation/d/1XoCF8HryqM0tICKe4zDgHKr-w6zcJG6_GoGQQ5MVYjA/edit?usp=sharing)
 
@@ -24,7 +24,7 @@ Go over syllabus & class requirements. This is a contract between students + pro
 * [Unicode](https://home.unicode.org/basic-info/overview/%5D), [HTML Charset](https://www.w3schools.com/html/html_charset.asp)
 * [Inspecting the Page](https://developers.google.com/web/tools/chrome-devtools/dom/)
 
-## In class assignment:
+## In class assignment
 
 Work with a partner and create a new pen at [Codepen](https://codepen.io/pen/) Add HTML to the pen that includes:
 
@@ -40,7 +40,7 @@ Work with a partner and create a new pen at [Codepen](https://codepen.io/pen/) A
   * Somewhere on the page, include a link to an external website. Make sure that link opens in a new tab or window. Bonus: Embed that link in the image.
   * Before you leave, make sure both students have a link to the codepen to revisit it after class
 
-# Homework:
+# Homework
 
 * Let's get inspired! Start finding creative portfolios, cool interactive experiences, or perfectly polished websites- whatever makes you excited about learning front end development. Be prepared to give a 2-3 min presentation to the class on the work that you found (do some research into its origins) and why you're interested in it.
 * Complete a Learning Log this week that will help you begin to learn the introductory concepts of HTML and CSS
@@ -57,13 +57,13 @@ Work with a partner and create a new pen at [Codepen](https://codepen.io/pen/) A
 * Download a code editor of your choice (Visual Studio Code, Atom, Brackets.io, etc)
   * In your code editor, create a new file named index.html. Take the code you created in class and copy and paste it into this file. Using [this as an example](https://codepen.io/callihiggins/pen/jOEjrPQ), add a Nav bar to your page that makes sense with the context of your restaurant's page. At the moment, it will just look like a bulleted list- thats ok! We'll make it look like a nav bar next week with css. Turn in this file in via NYU classes.
 
-## Additional Resources:
+## Additional Resources
 
-### Watch:
+### Watch
 * [Andrew Blum - What Is The Internet Really?](https://www.ted.com/talks/andrew_blum_what_is_the_internet_really)
 * [Don't Fear the Internet pt 1 - 4](http://www.dontfeartheinternet.com/) Note: the text editors mentioned in pt 4 are outdated
 
-### Review:
+### Review
 * [What's In An HTTP Request](http://rve.org.uk/dumprequest)
 * [HTML Boilerplate](https://github.com/callihiggins/IMA-FE/tree/master/02_jan30_day2/HTML_Boilerplate)
 * [HTML5 Element List](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/HTML5/HTML5_element_list)
