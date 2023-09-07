@@ -21,19 +21,19 @@
   * (https://slack.com/)
 * Alina Zeng
   * (https://www.apple.com/mac-studio/)
-* Jingwen *Zoey* Zhang
+* *Zoey* Jingwen Zhang
   * (https://pickerwheel.com/)
 * Kristopher Shi
   * (https://archive.org/web/)
-* Ruiqu *Aaron* Zhan
+* *Aaron* Ruiqu Zhan
   * (http://zhongguose.com/)
 * Yuhong *Sophia* Sun
   * (https://pickerwheel.com/)
-* Runjia *Jennifer* Qi
+* *Jennifer* Runjia Qi
   * (https://www.coursicle.com/)
-* Yerui *Yuris* Luo
+* *Yuris* Yerui Luo
   * (https://www.art.yale.edu/)
-* Ruohan *Vicky* Wang
+* *Vicky* Ruohan Wang
   * (https://color.adobe.com/create/color-wheel)
 * Anna Ren
   * (https://neuralzoo.com/)
