@@ -7,21 +7,27 @@
 ## Students
 
 * Jiwon Yu 
+  * (https://balmingtiger.com/)
 * Chelsea Yang
 * Meggie Weinheimer
 * Yuxiang Cheng
 * Jocelyn Wang
 * Jasmine Fan
+  * (https://slack.com/)
 * Alina Zeng
 * Jingwen Zhang
 * Kristopher Shi
+  * (https://archive.org/web/)
 * Ruiqu Zhan
-* Yuhong Sun
+* Yuhong *Sophia* Sun
+  * 
 * Runjia Qi
 * Yerui Luo
-* Ruohan Wang
+* Ruohan *Vicky* Wang
+  * (https://color.adobe.com/create/color-wheel)
 * Anna Ren
 * Zhaniya Korpebayeva
 
 ## Graduate Assistant
 * Ruby Zhang
+  * (https://slack.com/)
