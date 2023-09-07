@@ -2,6 +2,7 @@
 
 ## Professor
 * Lenin Compres
+  * [Encycolorpedia](https://encycolorpedia.com/html)
 
 ## Students
 
