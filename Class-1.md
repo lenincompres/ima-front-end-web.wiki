@@ -19,9 +19,10 @@ Go over syllabus & class requirements. This is a contract between students + pro
 ## HTML
 
 * [Meta tags](https://www.w3schools.com/tags/tag_meta.asp)
-* [Forms](https://htmldog.com/guides/html/beginner/forms/)
+* [Viewport Tag](https://www.w3schools.com/css/css_rwd_viewport.asp)
+* [HTML5 Semantics](http://diveintohtml5.info/semantics.html)
 * [Attributes](https://www.geeksforgeeks.org/html-attributes/)
-* [Unicode](https://home.unicode.org/basic-info/overview/%5D), [HTML Charset](https://www.w3schools.com/html/html_charset.asp)
+* [Unicode](https://home.unicode.org/basic-info/overview/), [HTML Charset](https://www.w3schools.com/html/html_charset.asp)
 * [Inspecting the Page](https://developers.google.com/web/tools/chrome-devtools/dom/)
 
 ## In class assignment
