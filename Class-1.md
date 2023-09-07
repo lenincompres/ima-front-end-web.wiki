@@ -14,6 +14,12 @@ Go over syllabus & class requirements. This is a contract between students + pro
 
 [Slides from today](https://docs.google.com/presentation/d/1TopvU9msiomXmC6m0DDSg0Oy3W669TZjBBCZ2wAnv7o/edit?usp=sharing)
 
+## Some links
+
+* [w3schools](https://www.w3schools.com/)
+* [github](https://github.com/)
+* [Codepen](https://codepen.io/pen/)
+
 # Part 2
 
 ## HTML
