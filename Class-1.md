@@ -32,7 +32,7 @@ Go over syllabus & class requirements. This is a contract between students + pro
 * [HTML5 Semantics](http://diveintohtml5.info/semantics.html)
   * [Attributes](https://www.geeksforgeeks.org/html-attributes/)
   * [Unicode](https://home.unicode.org/basic-info/overview/), [HTML Charset](https://www.w3schools.com/html/html_charset.asp)
-  * [Inspecting the Page](https://developers.google.com/web/tools/chrome-devtools/dom/)
+* [Inspecting the Page](https://developers.google.com/web/tools/chrome-devtools/dom/)
 
 ## In class assignment
 
