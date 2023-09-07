@@ -1,5 +1,8 @@
 # The Class
 
+## Professor
+* Lenin Compres
+
 ## Students
 
 * Jiwon Yu 
@@ -17,9 +20,6 @@
 * Yerui Luo
 * Ruohan Wang
 * Anna Ren
-
-## Professor
-* Lenin Compres
 
 ## Graduate Assistant
 * Ruby Zhang
