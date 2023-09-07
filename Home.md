@@ -20,6 +20,7 @@
 * Yerui Luo
 * Ruohan Wang
 * Anna Ren
+* Zhaniya Korpebayeva
 
 ## Graduate Assistant
 * Ruby Zhang
