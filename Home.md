@@ -27,7 +27,8 @@
   * (https://archive.org/web/)
 * *Aaron* Ruiqu Zhan
   * (http://zhongguose.com/)
-  * (https://chipped-silica-619.notion.site/Week-1-9a553909ba104d56b8caac98dd18ccae?pvs=4)
+  * HW#1
+    (https://chipped-silica-619.notion.site/Week-1-9a553909ba104d56b8caac98dd18ccae?pvs=4)
 * Yuhong *Sophia* Sun
   * (https://pickerwheel.com/)
 * *Jennifer* Runjia Qi
