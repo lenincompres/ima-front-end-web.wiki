@@ -33,7 +33,7 @@
   * (https://pickerwheel.com/)
 * *Jennifer* Runjia Qi
   * (https://www.coursicle.com/)
-  * [Assignment 1](https://drive.google.com/file/d/1LrxRXYCXTDoVzLl3PwHEUqJWcoYFimIf/view?usp=share_link)[Inspiration Website](https://www.meteorshowers.org/view/Lyrids)
+  * [Assignment 1](https://drive.google.com/file/d/1LrxRXYCXTDoVzLl3PwHEUqJWcoYFimIf/view?usp=share_link)[Inspiration Website] & (https://www.meteorshowers.org/view/Lyrids)
 * *Yuris* Yerui Luo
   * (https://www.art.yale.edu/)
 * *Vicky* Ruohan Wang
