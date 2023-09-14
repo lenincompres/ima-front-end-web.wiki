@@ -23,8 +23,8 @@
   * [slack](https://slack.com/)
 * Alina Zeng
   * [apple](https://www.apple.com/mac-studio/)
-  * [inspo website: nyt] (https://www.nytimes.com/)
-  * [inspo website: airbnb] (https://www.airbnb.com/)
+  * [inspo website: nyt](https://www.nytimes.com/)
+  * [inspo website: airbnb](https://www.airbnb.com/)
 * *Zoey* Jingwen Zhang
   * [pickerwheel](https://pickerwheel.com/)
 * Kristopher Shi
