@@ -40,6 +40,7 @@
   * [adobe](https://color.adobe.com/create/color-wheel)
 * Anna Ren
   * [neuralzoo](https://neuralzoo.com/)
+  * [Assignment 1](https://docs.google.com/document/d/1aRpZgIcw5K-koOVhahnCy_rOBvxcn-Ra2Cb7urRqdkE/edit?usp=sharing)
 * Zhaniya Korpebayeva
   * [radiooooo](https://radiooooo.com/)
   * https://docs.google.com/document/d/1sYw6Tg9lRlN5IA5TSVDouiP0YpoKtwqAgDTm6a7bpVg/edit?usp=sharing 
