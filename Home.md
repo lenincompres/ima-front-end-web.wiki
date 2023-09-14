@@ -33,6 +33,7 @@
   * (https://pickerwheel.com/)
 * *Jennifer* Runjia Qi
   * (https://www.coursicle.com/)
+  * [Assignment 1](https://drive.google.com/file/d/1LrxRXYCXTDoVzLl3PwHEUqJWcoYFimIf/view?usp=share_link)
 * *Yuris* Yerui Luo
   * (https://www.art.yale.edu/)
 * *Vicky* Ruohan Wang
