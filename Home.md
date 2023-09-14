@@ -21,6 +21,7 @@
 * [Assignment 1](https://frontendwebjocelynwang.wordpress.com/2023/09/14/homework-1/)
 * Jasmine Fan
   * [slack](https://slack.com/)
+  * [Learning Log](https://www.notion.so/Front-End-Web-Learning-Log-Jasmine-Fan-dbf36538fe344a4d9bd62500d642acca?pvs=4)
 * Alina Zeng
   * [apple](https://www.apple.com/mac-studio/)
 * *Zoey* Jingwen Zhang
