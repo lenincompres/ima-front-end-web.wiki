@@ -17,13 +17,13 @@
   * [thangs](https://thangs.com/)
   * [_**Homework**_](https://awake-caption-9d1.notion.site/Front-End-Web-3007a94c423b4cd3aa45acd051a40095?pvs=4) 
 * Jocelyn Wang
-  * [ticketmaster][(https://www.ticketmaster.com/)
+  * [ticketmaster](https://www.ticketmaster.com/)
 * Jasmine Fan
   * [slack](https://slack.com/)
 * Alina Zeng
   * [apple](https://www.apple.com/mac-studio/)
 * *Zoey* Jingwen Zhang
-  * [pickerwheel(https://pickerwheel.com/)
+  * [pickerwheel](https://pickerwheel.com/)
 * Kristopher Shi
   * [archive](https://archive.org/web/)
 * *Aaron* Ruiqu Zhan
