@@ -42,6 +42,8 @@
   * [neuralzoo](https://neuralzoo.com/)
 * Zhaniya Korpebayeva
   * [radiooooo](https://radiooooo.com/)
+  * https://docs.google.com/document/d/1sYw6Tg9lRlN5IA5TSVDouiP0YpoKtwqAgDTm6a7bpVg/edit?usp=sharing 
+
 
 ## Graduate Assistant
 * Ruby Zhang
