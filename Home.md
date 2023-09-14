@@ -11,6 +11,7 @@
   * [Assignment 1](https://brawny-lamb-f63.notion.site/Front-End-Web-Week-1-6bc04d3f0cd049c69d9e08587fc430ef?pvs=4)
 * Jiwon Yu 
   * [balmingtiger](https://balmingtiger.com/)
+  * [blog!!!!!!!!!!](https://www.notion.so/jiw0n/Front-End-Web-63c65c5c3bcb4428b8dd1c8303f00b7d?pvs=4)
 * Chelsea Yang
 * Meggie Weinheimer
   * [adafruit](https://www.adafruit.com/category/37)
