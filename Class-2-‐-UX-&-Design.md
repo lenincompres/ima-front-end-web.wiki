@@ -1,7 +1,7 @@
 # Part 1
 * HTML questions?
 * Mini-presentations on design inspiration
-* Principles of UX: [Slides](https://docs.google.com/presentation/d/1DzwlTWRKQWH92bQHWUIbns5OhnsdlsWGrIVbrArr2D0/edit?usp=sharing)
+* Principles of UX: [Slides](https://docs.google.com/presentation/d/1aVbkrPL1YbHsQaoPYALGYZ2d6OKiW08qcBSnzkwsMys/)
   * Organize your content into a hierarchical structure (aka, Information Architecture) to reduce complexity
   * Wireframing
     * Removes design and content from the experience
@@ -35,7 +35,7 @@
   * Fill in the gaps on anything they got wrong. What, if anything, is confusing about your wireframes?
   * Discuss why you chose the content you included on the homepage and what you left out
   * Repeat with the other team's drawings
-* Design Overview [Slides](https://docs.google.com/presentation/d/1OYlmelqCMLliTM06nM_0S21mJjJd21tX5ZE646_puAU/)
+* Design Overview [Slides](https://docs.google.com/presentation/d/1_aujQAcw3I2czV-PYn5XEX3Dicra2szamLIHCmd1eRg/edit?usp=sharing)
   * [10 Basics of Visual Design](https://blog.prototypr.io/10-basic-principles-of-visual-design-55b86b9f7241)
   * Grids and layout
   * [Grid Theory](https://www.creativebloq.com/web-design/grid-theory-41411345)
