@@ -2,47 +2,47 @@
 
 ## Professor
 * Lenin Compres
-  * [Encycolorpedia](https://encycolorpedia.com/html)
+  * [encycolorpedia](https://encycolorpedia.com/html)
 
 ## Students
 
 * *Callie*
-  * (https://www.pixiv.net/)
+  * [pixiv](https://www.pixiv.net/)
 * Jiwon Yu 
-  * (https://balmingtiger.com/)
+  * [balmingtiger](https://balmingtiger.com/)
 * Chelsea Yang
 * Meggie Weinheimer
-  * (https://www.adafruit.com/category/37)
-* Yuxiang Cheng [_**Homework**_](https://awake-caption-9d1.notion.site/Front-End-Web-3007a94c423b4cd3aa45acd051a40095?pvs=4) 
-  * (https://thangs.com/)
+  * [adafruit](https://www.adafruit.com/category/37)
+* Yuxiang Cheng 
+  * [thangs](https://thangs.com/)
+  * [_**Homework**_](https://awake-caption-9d1.notion.site/Front-End-Web-3007a94c423b4cd3aa45acd051a40095?pvs=4) 
 * Jocelyn Wang
-  * (https://www.ticketmaster.com/)
+  * [ticketmaster][(https://www.ticketmaster.com/)
 * Jasmine Fan
-  * (https://slack.com/)
+  * [slack](https://slack.com/)
 * Alina Zeng
-  * (https://www.apple.com/mac-studio/)
+  * [apple](https://www.apple.com/mac-studio/)
 * *Zoey* Jingwen Zhang
-  * (https://pickerwheel.com/)
+  * [pickerwheel(https://pickerwheel.com/)
 * Kristopher Shi
-  * (https://archive.org/web/)
+  * [archive](https://archive.org/web/)
 * *Aaron* Ruiqu Zhan
-  * (http://zhongguose.com/)
-  * HW#1
-    (https://chipped-silica-619.notion.site/Week-1-9a553909ba104d56b8caac98dd18ccae?pvs=4)
+  * [zhongguose](http://zhongguose.com/)
+  * [HW#1](https://chipped-silica-619.notion.site/Week-1-9a553909ba104d56b8caac98dd18ccae?pvs=4)
 * Yuhong *Sophia* Sun
-  * (https://pickerwheel.com/)
+  * [pickerwheel](https://pickerwheel.com/)
 * *Jennifer* Runjia Qi
-  * (https://www.coursicle.com/)
+  * [coursicle](https://www.coursicle.com/)
   * [Assignment 1](https://drive.google.com/file/d/1LrxRXYCXTDoVzLl3PwHEUqJWcoYFimIf/view?usp=share_link) & [Inspiration Website](https://www.meteorshowers.org/view/Lyrids)
 * *Yuris* Yerui Luo
-  * (https://www.art.yale.edu/)
+  * [art.yale](https://www.art.yale.edu/)
 * *Vicky* Ruohan Wang
-  * (https://color.adobe.com/create/color-wheel)
+  * [adobe](https://color.adobe.com/create/color-wheel)
 * Anna Ren
-  * (https://neuralzoo.com/)
+  * [neuralzoo](https://neuralzoo.com/)
 * Zhaniya Korpebayeva
-  * (https://radiooooo.com/)
+  * [radiooooo](https://radiooooo.com/)
 
 ## Graduate Assistant
 * Ruby Zhang
-  * (https://slack.com/)
+  * [slack](https://slack.com/)
