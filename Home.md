@@ -30,6 +30,7 @@
   * [pickerwheel](https://pickerwheel.com/)
 * Kristopher Shi
   * [archive](https://archive.org/web/)
+  * [BL0G](https://www.notion.so/Learning-Log-425730ed72324ac7b2b88fa99a688263?pvs=4)
 * *Aaron* Ruiqu Zhan
   * [zhongguose](http://zhongguose.com/)
   * [HW#1](https://chipped-silica-619.notion.site/Week-1-9a553909ba104d56b8caac98dd18ccae?pvs=4)
