@@ -21,7 +21,6 @@
 * [Assignment 1](https://frontendwebjocelynwang.wordpress.com/2023/09/14/homework-1/)
 * Jasmine Fan
   * [slack](https://slack.com/)
-  * [Learning Log](https://www.notion.so/Front-End-Web-Learning-Log-Jasmine-Fan-dbf36538fe344a4d9bd62500d642acca?pvs=4)
 * Alina Zeng
   * [apple](https://www.apple.com/mac-studio/)
 * *Zoey* Jingwen Zhang
@@ -38,6 +37,7 @@
   * [Assignment 1](https://drive.google.com/file/d/1LrxRXYCXTDoVzLl3PwHEUqJWcoYFimIf/view?usp=share_link) & [Inspiration Website](https://www.meteorshowers.org/view/Lyrids)
 * *Yuris* Yerui Luo
   * [art.yale](https://www.art.yale.edu/)
+  * [Learning Logs](https://www.notion.so/Front-End-Web-10b8020581dc4eacbf4442341ef97382?pvs=4)
 * *Vicky* Ruohan Wang
   * [adobe](https://color.adobe.com/create/color-wheel)
 * Anna Ren
