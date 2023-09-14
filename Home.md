@@ -54,4 +54,4 @@
 
 ## Graduate Assistant
 * Ruby Zhang
-  * [slack](https://slack.com/)
+  * [Ruby Zhang](https://rubyqianru.cargo.site/)
