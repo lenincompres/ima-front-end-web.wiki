@@ -20,7 +20,7 @@
   * [_**Homework**_](https://awake-caption-9d1.notion.site/Front-End-Web-3007a94c423b4cd3aa45acd051a40095?pvs=4) 
 * Jocelyn Wang
   * [ticketmaster](https://www.ticketmaster.com/)
-* [Assignment 1](https://frontendwebjocelynwang.wordpress.com/2023/09/14/homework-1/)
+  * [Assignment 1](https://frontendwebjocelynwang.wordpress.com/2023/09/14/homework-1/)
 * Jasmine Fan
   * [slack](https://slack.com/)
 * Alina Zeng
