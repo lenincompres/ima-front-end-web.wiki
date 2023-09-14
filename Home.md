@@ -6,8 +6,9 @@
 
 ## Students
 
-* *Callie*
+* *Callie* Qiu
   * [pixiv](https://www.pixiv.net/)
+  * [Assignment 1](https://brawny-lamb-f63.notion.site/Front-End-Web-Week-1-6bc04d3f0cd049c69d9e08587fc430ef?pvs=4)
 * Jiwon Yu 
   * [balmingtiger](https://balmingtiger.com/)
 * Chelsea Yang
@@ -23,7 +24,8 @@
   * [slack](https://slack.com/)
 * Alina Zeng
   * [apple](https://www.apple.com/mac-studio/)
-  * [Learning Log](https://alinazeng.notion.site/week-1-474585a8e6604087a255f74a6315fad3?pvs=4)
+  * [inspo website: nyt](https://www.nytimes.com/)
+  * [inspo website: airbnb](https://www.airbnb.com/)
 * *Zoey* Jingwen Zhang
   * [pickerwheel](https://pickerwheel.com/)
 * Kristopher Shi
