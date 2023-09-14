@@ -34,7 +34,7 @@
   * [HW#1](https://chipped-silica-619.notion.site/Week-1-9a553909ba104d56b8caac98dd18ccae?pvs=4)
 * Yuhong *Sophia* Sun
   * [flourish](https://flourish.studio/examples/)
-  * [Homework1]https://www.notion.so/Website-Inspiration-ed93618074734cbf9ba7e72ae16b225b?pvs=4
+  * [Homework1](https://www.notion.so/Website-Inspiration-ed93618074734cbf9ba7e72ae16b225b?pvs=4)
 * *Jennifer* Runjia Qi
   * [coursicle](https://www.coursicle.com/)
   * [Assignment 1](https://drive.google.com/file/d/1LrxRXYCXTDoVzLl3PwHEUqJWcoYFimIf/view?usp=share_link) & [Inspiration Website](https://www.meteorshowers.org/view/Lyrids)
