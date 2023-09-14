@@ -13,7 +13,7 @@
 * Chelsea Yang
 * Meggie Weinheimer
   * (https://www.adafruit.com/category/37)
-* Yuxiang Cheng
+* Yuxiang Cheng[Homework](https://awake-caption-9d1.notion.site/Front-End-Web-3007a94c423b4cd3aa45acd051a40095?pvs=4) 
   * (https://thangs.com/)
 * Jocelyn Wang
   * (https://www.ticketmaster.com/)
