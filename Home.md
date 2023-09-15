@@ -28,6 +28,7 @@
   * [Learning Log](https://alinazeng.notion.site/Frontend-Web-558fa37c50fc430ba2bc4b72edaf21c5?pvs=4)
 * *Zoey* Jingwen Zhang
   * [pickerwheel](https://pickerwheel.com/)
+  * [Blog 1](https://www.notion.so/Weekly-log-1-506d823ee6a94bcc997ce6a2aa1aaeff?pvs=4)
 * Kristopher Shi
   * [archive](https://archive.org/web/)
   * [BL0G](https://www.notion.so/Learning-Log-425730ed72324ac7b2b88fa99a688263?pvs=4)
