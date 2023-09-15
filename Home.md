@@ -15,6 +15,7 @@
 * Chelsea Yang
 * Meggie Weinheimer
   * [adafruit](https://www.adafruit.com/category/37)
+  * [class blog](https://pattern-lumber-a5e.notion.site/Front-End-Web-8705bed179544577ba0ac9a43441b0a7?pvs=4)
 * Yuxiang Cheng 
   * [thangs](https://thangs.com/)
   * [_**Homework**_](https://awake-caption-9d1.notion.site/Front-End-Web-3007a94c423b4cd3aa45acd051a40095?pvs=4) 
