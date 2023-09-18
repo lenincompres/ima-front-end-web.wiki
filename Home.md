@@ -47,6 +47,7 @@
   * [Learning Logs](https://www.notion.so/Front-End-Web-10b8020581dc4eacbf4442341ef97382?pvs=4)
 * *Vicky* Ruohan Wang
   * [adobe](https://color.adobe.com/create/color-wheel)
+  * [Learning Logs](https://worried-decade-1de.notion.site/HW1-07562d3b034144cb9cb701d6c4efbd47?pvs=4)
 * Anna Ren
   * [neuralzoo](https://neuralzoo.com/)
   * [Assignment 1](https://docs.google.com/document/d/1aRpZgIcw5K-koOVhahnCy_rOBvxcn-Ra2Cb7urRqdkE/edit?usp=sharing)
