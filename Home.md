@@ -6,13 +6,44 @@
 
 ## Students
 
-* *Callie* Qiu
-  * [pixiv](https://www.pixiv.net/)
-  * [Assignment 1](https://brawny-lamb-f63.notion.site/Front-End-Web-Week-1-6bc04d3f0cd049c69d9e08587fc430ef?pvs=4)
+* Sophia Sun
+  * [flourish](https://flourish.studio/examples/)
+  * [Homework1](https://www.notion.so/Website-Inspiration-ed93618074734cbf9ba7e72ae16b225b?pvs=4)
+* Jasmine Fan
+  * [slack](https://slack.com/)
+* Kristopher Shi
+  * [archive](https://archive.org/web/)
+  * [BL0G](https://www.notion.so/Learning-Log-425730ed72324ac7b2b88fa99a688263?pvs=4)
 * Jiwon Yu 
   * [balmingtiger](https://balmingtiger.com/)
   * [blog!!!!!!!!!!](https://www.notion.so/jiw0n/Front-End-Web-63c65c5c3bcb4428b8dd1c8303f00b7d?pvs=4)
-* Chelsea Yang
+* Vicky Wang
+  * [adobe](https://color.adobe.com/create/color-wheel)
+  * [Learning Logs](https://worried-decade-1de.notion.site/HW1-07562d3b034144cb9cb701d6c4efbd47?pvs=4)
+* Aaron Zhan
+  * [zhongguose](http://zhongguose.com/)
+  * [HW#1](https://chipped-silica-619.notion.site/Week-1-9a553909ba104d56b8caac98dd18ccae?pvs=4)
+* Anna Ren
+  * [neuralzoo](https://neuralzoo.com/)
+  * [Assignment 1](https://docs.google.com/document/d/1aRpZgIcw5K-koOVhahnCy_rOBvxcn-Ra2Cb7urRqdkE/edit?usp=sharing)
+* Jennifer Qi
+  * [coursicle](https://www.coursicle.com/)
+  * [Assignment 1](https://drive.google.com/file/d/1LrxRXYCXTDoVzLl3PwHEUqJWcoYFimIf/view?usp=share_link) & [Inspiration Website](https://www.meteorshowers.org/view/Lyrids)
+* Yuris Luo
+  * [art.yale](https://www.art.yale.edu/)
+  * [Learning Logs](https://www.notion.so/Front-End-Web-10b8020581dc4eacbf4442341ef97382?pvs=4)
+* Callie Qiu
+  * [pixiv](https://www.pixiv.net/)
+  * [Assignment 1](https://brawny-lamb-f63.notion.site/Front-End-Web-Week-1-6bc04d3f0cd049c69d9e08587fc430ef?pvs=4)
+* Zhaniya Korpebayeva
+  * [radiooooo](https://radiooooo.com/)
+  * [Learning Logs](https://docs.google.com/document/d/1sYw6Tg9lRlN5IA5TSVDouiP0YpoKtwqAgDTm6a7bpVg/edit?usp=sharing)
+* Alina Zeng
+  * [apple](https://www.apple.com/mac-studio/)
+  * [Learning Log](https://alinazeng.notion.site/Frontend-Web-558fa37c50fc430ba2bc4b72edaf21c5?pvs=4)
+* Zoey Zhang
+  * [pickerwheel](https://pickerwheel.com/)
+  * [Blog 1](https://www.notion.so/Weekly-log-1-506d823ee6a94bcc997ce6a2aa1aaeff?pvs=4)
 * Meggie Weinheimer
   * [adafruit](https://www.adafruit.com/category/37)
   * [class blog](https://pattern-lumber-a5e.notion.site/Front-End-Web-8705bed179544577ba0ac9a43441b0a7?pvs=4)
@@ -22,38 +53,7 @@
 * Jocelyn Wang
   * [ticketmaster](https://www.ticketmaster.com/)
   * [Assignment 1](https://frontendwebjocelynwang.wordpress.com/2023/09/14/homework-1/)
-* Jasmine Fan
-  * [slack](https://slack.com/)
-* Alina Zeng
-  * [apple](https://www.apple.com/mac-studio/)
-  * [Learning Log](https://alinazeng.notion.site/Frontend-Web-558fa37c50fc430ba2bc4b72edaf21c5?pvs=4)
-* *Zoey* Jingwen Zhang
-  * [pickerwheel](https://pickerwheel.com/)
-  * [Blog 1](https://www.notion.so/Weekly-log-1-506d823ee6a94bcc997ce6a2aa1aaeff?pvs=4)
-* Kristopher Shi
-  * [archive](https://archive.org/web/)
-  * [BL0G](https://www.notion.so/Learning-Log-425730ed72324ac7b2b88fa99a688263?pvs=4)
-* *Aaron* Ruiqu Zhan
-  * [zhongguose](http://zhongguose.com/)
-  * [HW#1](https://chipped-silica-619.notion.site/Week-1-9a553909ba104d56b8caac98dd18ccae?pvs=4)
-* Yuhong *Sophia* Sun
-  * [flourish](https://flourish.studio/examples/)
-  * [Homework1](https://www.notion.so/Website-Inspiration-ed93618074734cbf9ba7e72ae16b225b?pvs=4)
-* *Jennifer* Runjia Qi
-  * [coursicle](https://www.coursicle.com/)
-  * [Assignment 1](https://drive.google.com/file/d/1LrxRXYCXTDoVzLl3PwHEUqJWcoYFimIf/view?usp=share_link) & [Inspiration Website](https://www.meteorshowers.org/view/Lyrids)
-* *Yuris* Yerui Luo
-  * [art.yale](https://www.art.yale.edu/)
-  * [Learning Logs](https://www.notion.so/Front-End-Web-10b8020581dc4eacbf4442341ef97382?pvs=4)
-* *Vicky* Ruohan Wang
-  * [adobe](https://color.adobe.com/create/color-wheel)
-  * [Learning Logs](https://worried-decade-1de.notion.site/HW1-07562d3b034144cb9cb701d6c4efbd47?pvs=4)
-* Anna Ren
-  * [neuralzoo](https://neuralzoo.com/)
-  * [Assignment 1](https://docs.google.com/document/d/1aRpZgIcw5K-koOVhahnCy_rOBvxcn-Ra2Cb7urRqdkE/edit?usp=sharing)
-* Zhaniya Korpebayeva
-  * [radiooooo](https://radiooooo.com/)
-  * [Learning Logs](https://docs.google.com/document/d/1sYw6Tg9lRlN5IA5TSVDouiP0YpoKtwqAgDTm6a7bpVg/edit?usp=sharing)
+* Chelsea Yang
 
 
 ## Graduate Assistant
