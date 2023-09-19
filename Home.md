@@ -59,7 +59,8 @@
 ## Graduate Assistant
 * Ruby Zhang
   * [Ruby Zhang](https://rubyqianru.cargo.site/)
-<details> 
-<summary>learning Log</summary>
-whatever </details>
+  * <details> 
+     <summary>learning Log</summary>
+       whatever 
+   </details>
 
