@@ -61,6 +61,6 @@
   * [Office Hour](https://calendar.app.google/DqBArANKPqtSV7sUA)
   <details> 
      <summary>Blog</summary>
-     <a href="[Ruby Qianru](https://rubyqianru.cargo.site/)">Ruby Qianru</a>
+     <a href="https://rubyqianru.cargo.site/">Ruby Qianru</a>
    </details>
 
