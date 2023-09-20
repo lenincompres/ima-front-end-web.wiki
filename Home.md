@@ -61,6 +61,6 @@
   * [Office Hour](https://calendar.app.google/DqBArANKPqtSV7sUA)
   <details> 
      <summary>Blog</summary>
-       [Ruby Zhang](https://rubyqianru.cargo.site/)
+      * [Ruby Zhang](https://rubyqianru.cargo.site/)
    </details>
 
