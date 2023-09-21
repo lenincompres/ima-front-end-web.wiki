@@ -3,6 +3,7 @@
 ## Professor
 * Lenin Compres
   * [encycolorpedia](https://encycolorpedia.com/html)
+  * [Office Hours](https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ3NlqHFyNZHQO9K9PCrCzhRv5-F5FYAaMyMtiyWD41lBhQ5yNFdUs9PTNpN779gOEoVfNfCbgEK)
 
 ## Students
 
