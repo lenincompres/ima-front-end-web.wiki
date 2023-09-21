@@ -8,8 +8,7 @@
 
 * Sophia Sun
   * [flourish](https://flourish.studio/examples/)
-  * [HW1](https://www.notion.so/Website-Inspiration-ed93618074734cbf9ba7e72ae16b225b?pvs=4)
-  * [HW2](https://www.notion.so/HW2-75149901d8ff4bf1bb2be1aa97f7ad58?pvs=4)
+  * [Learning Logs](https://www.notion.so/b0484d4994c542af937db143d0e55f35?v=087e9a11493b444f9f829788e947ef23&pvs=44)
 * Jasmine Fan
   * [slack](https://slack.com/)
 * Kristopher Shi
