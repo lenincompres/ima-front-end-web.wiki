@@ -18,7 +18,7 @@
   * Add a background color to at least one element on the page
   * Include and style at least one span element
   * Style your nav bar so it looks like a nav bar (the placement is up to you)
-  * Refer to this [W3 Schools guide](https://www.w3schools.com/css/css_navbar.asp)
+    * Refer to this [W3 Schools guide](https://www.w3schools.com/css/css_navbar.asp)
     * Its ok if the links in the menu do not go anywhere
   * Feel free to add any additional CSS styling you desire.
   * Upload your index.html and style.css file to NYU Classes
