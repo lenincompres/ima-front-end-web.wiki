@@ -29,6 +29,7 @@
 * Jennifer Qi
   * [coursicle](https://www.coursicle.com/)
   * [Assignment 1](https://drive.google.com/file/d/1LrxRXYCXTDoVzLl3PwHEUqJWcoYFimIf/view?usp=share_link) & [Inspiration Website](https://www.meteorshowers.org/view/Lyrids)
+  *[Assignment 2](https://www.notion.so/HW-2-6f7c03aaad7d44efb33cfdde5bde0025?pvs=4)
 * Yuris Luo
   * [art.yale](https://www.art.yale.edu/)
   * [Learning Logs](https://www.notion.so/Front-End-Web-10b8020581dc4eacbf4442341ef97382?pvs=4)
