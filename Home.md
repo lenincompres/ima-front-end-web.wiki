@@ -63,6 +63,7 @@
   * [Assignment 1](https://frontendwebjocelynwang.wordpress.com/2023/09/14/homework-1/)
   * [Assignment 2](https://frontendwebjocelynwang.wordpress.com)
 * Chelsea Yang
+  * [Learning Log] (https://www.notion.so/Front-End-Web-a67a8673231c42c48e3a9c22a37a07eb?pvs=4)
 
 
 ## Graduate Assistant
