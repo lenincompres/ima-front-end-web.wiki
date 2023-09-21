@@ -19,7 +19,8 @@
   * [blog!!!!!!!!!!](https://www.notion.so/jiw0n/Front-End-Web-63c65c5c3bcb4428b8dd1c8303f00b7d?pvs=4)
 * Vicky Wang
   * [adobe](https://color.adobe.com/create/color-wheel)
-  * [Learning Logs](https://worried-decade-1de.notion.site/HW1-07562d3b034144cb9cb701d6c4efbd47?pvs=4)
+  * [blog 1](https://worried-decade-1de.notion.site/HW1-07562d3b034144cb9cb701d6c4efbd47?pvs=4)
+  * [blog 2](https://www.notion.so/HW-2-1e472b5d905a4892aac9440af9deda26?pvs=4)
 * Aaron Zhan
   * [zhongguose](http://zhongguose.com/)
   * [HW#1](https://chipped-silica-619.notion.site/Week-1-9a553909ba104d56b8caac98dd18ccae?pvs=4)
