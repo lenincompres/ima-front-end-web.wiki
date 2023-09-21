@@ -56,6 +56,7 @@
 * Jocelyn Wang
   * [ticketmaster](https://www.ticketmaster.com/)
   * [Assignment 1](https://frontendwebjocelynwang.wordpress.com/2023/09/14/homework-1/)
+ * [Assignment 2](https://frontendwebjocelynwang.wordpress.com)
 * Chelsea Yang
 
 
