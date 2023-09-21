@@ -12,6 +12,7 @@
   * [Learning Logs](https://www.notion.so/b0484d4994c542af937db143d0e55f35?v=087e9a11493b444f9f829788e947ef23&pvs=44)
 * Jasmine Fan
   * [slack](https://slack.com/)
+  * [notion](https://www.notion.so/Front-End-Web-Learning-Log-Jasmine-Fan-dbf36538fe344a4d9bd62500d642acca)
 * Kristopher Shi
   * [archive](https://archive.org/web/)
   * [BL0G](https://www.notion.so/Learning-Log-425730ed72324ac7b2b88fa99a688263?pvs=4)
