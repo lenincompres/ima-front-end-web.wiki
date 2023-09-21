@@ -67,7 +67,8 @@
       * [Google Slides](https://docs.google.com/presentation/u/0/)
       * [Figma](https://www.figma.com/)
       * [Gimp](https://www.gimp.org/)
-# Homework
+
+## Homework
 * Finish your in-class assignment. If your wireframe and sitemap are hand drawn, be sure to scan them or take a photo of them. Be prepared to present your idea in class and explain your choices.
 * Starting with the wireframe you already created, make a mock up of your Craigslist homepage redesign complete with all visual design. Please use software to generate your mockup as a jpg, pdf, or png (several options are posted above but you may use anything you like)
 * Read
