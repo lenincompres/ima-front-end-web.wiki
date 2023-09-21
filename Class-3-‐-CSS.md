@@ -2,7 +2,7 @@
 
 * Have you done your learning log this week? Respond to one or several of this week's readings.
 * Craigslist Redesign Presentations
-* [Today's slides](https://docs.google.com/presentation/d/1Cw5dywkMSSx6haSo7BXqiF7f5z8wzzi0cSqX2LaHoo8/edit?usp=sharing)
+* [Today's slides](https://docs.google.com/presentation/d/1MbLL92bmPDSnKgz3QASUs0s3gC6CLJCiYGPeZ4E15Ts/)
   * HTML Refresher
   * [Absolute vs. Relative Paths](https://www.coffeecup.com/help/articles/absolute-vs-relative-pathslinks/)
   * [What is the DOM?](https://css-tricks.com/dom/)
