@@ -37,7 +37,7 @@
   * [Assignment 2](https://www.notion.so/HW-2-6f7c03aaad7d44efb33cfdde5bde0025?pvs=4)
 * Yuris Luo
   * [art.yale](https://www.art.yale.edu/)
-  * [Learning Logs](https://www.notion.so/Class-Notes-66fe8e944c14476aa9e8165fcd0d9ec4?pvs=4)
+  * [Learning Logs](https://www.notion.so/invite/8bec32f3f52ada87e80244b5bf93b7c2bb76ea5e)
 * Callie Qiu
   * [pixiv](https://www.pixiv.net/)
   * [Assignment 1](https://brawny-lamb-f63.notion.site/Front-End-Web-Week-1-6bc04d3f0cd049c69d9e08587fc430ef?pvs=4)
