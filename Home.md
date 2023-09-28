@@ -36,6 +36,7 @@
   * [coursicle](https://www.coursicle.com/)
   * [Assignment 1](https://drive.google.com/file/d/1LrxRXYCXTDoVzLl3PwHEUqJWcoYFimIf/view?usp=share_link) & [Inspiration Website](https://www.meteorshowers.org/view/Lyrids)
   * [Assignment 2](https://www.notion.so/HW-2-6f7c03aaad7d44efb33cfdde5bde0025?pvs=4)
+  * [Assignment 3](https://drive.google.com/drive/folders/1qZZ4IZGZQItA9EbUi47tEH_vIlZ6PEqR?usp=sharing)
 * Yuris Luo
   * [art.yale](https://www.art.yale.edu/)
   * [Learning Logs](https://vivid-cosmonaut-841.notion.site/Front-End-Web-Learning-Bolg-10b8020581dc4eacbf4442341ef97382?pvs=4)
