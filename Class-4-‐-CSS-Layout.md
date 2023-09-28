@@ -16,7 +16,7 @@
 * [Little CSS Stuff Newcomers Get Confused ABout](http://css-tricks.com/little-css-stuff-newcomers-get-confused-about/)
 * [The Holy Grail of CSS Centering](http://webdesign.tutsplus.com/tutorials/the-holy-grail-of-css-centering--cms-22114)
 * [CSS Reset](https://meyerweb.com/eric/tools/css/reset/)
-Moodboards
+* Moodboards
 * [Moodboards for Websites, explained](https://www.smartbugmedia.com/blog/what-is-a-mood-board-and-how-can-it-influence-my-website-design)
 * [Pinterest Moodboard Example](https://www.pinterest.com/pin/331999803756049839/)
 # Part 2
