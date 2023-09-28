@@ -56,7 +56,7 @@
   * [pickerwheel](https://pickerwheel.com/)
   * [Blog 1](https://www.notion.so/Weekly-log-1-506d823ee6a94bcc997ce6a2aa1aaeff?pvs=4)
   * [Blog 2](https://www.notion.so/Front-End-Web-Log-2-ec94aeb79a964dcb91fe74a7c391c6ec)
-  * [Assignment 3] (https://www.notion.so/assignment-3-d8802aabf1314bd0993e58831087a013)
+  * [Assignment 3](https://www.notion.so/assignment-3-d8802aabf1314bd0993e58831087a013)
 * Meggie Weinheimer
   * [adafruit](https://www.adafruit.com/category/37)
   * [class blog](https://pattern-lumber-a5e.notion.site/Front-End-Web-8705bed179544577ba0ac9a43441b0a7?pvs=4)
