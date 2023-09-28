@@ -1,6 +1,11 @@
 # Part 1
 * Homework questions?
-* VS Code- [HTML Boilerplate](https://marketplace.visualstudio.com/items?itemName=sidthesloth.html5-boilerplate)
+* Code editor VS Code
+  * Install and add packages:
+    * Live server
+    * Beautify
+    * [HTML Boilerplate](https://marketplace.visualstudio.com/items?itemName=sidthesloth.html5-boilerplate)
+      * Contemplate AI
 * Intro to [Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
   * Play	[Flexbox Froggy!](https://flexboxfroggy.com/)
 * Extra time? Checkout out Grid:
