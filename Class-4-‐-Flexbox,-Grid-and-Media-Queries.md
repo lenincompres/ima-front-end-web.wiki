@@ -5,7 +5,6 @@
   * Play	[Flexbox Froggy!](https://flexboxfroggy.com/)
 * Extra time? Checkout out Grid:
   * [A complete guide to Grid](https://css-tricks.com/snippets/css/complete-guide-grid/)
-  * [When to use Flexbox and when to use CSS Grid](https://blog.logrocket.com/css-flexbox-vs-css-grid/)
   * Play [Grid Garden](https://codepip.com/games/grid-garden/)
 ## RESOURCES
 * [CSS Tricks - Set Page Background to a Full Image](http://css-tricks.com/perfect-full-page-background-image/)
@@ -33,8 +32,9 @@ When you push your code for the first time from Github Desktop, make sure you un
     * Make sure buttons are large enough to tap
     * Use a larger font-size, no less than 16px
     * [Examples of Effective Mobile Website Design](https://www.impactbnd.com/examples-of-effective-mobile-website-design)
-* Media Queries in-class challenge
+* In-class challenge: Create a repository for your Craiglist Project. Create a media query for it.
 ## RESOURCES
+* [When to use Flexbox and when to use CSS Grid](https://blog.logrocket.com/css-flexbox-vs-css-grid/)
 * [Using Media Queries-Mozilla](https://developer.mozilla.org/en-US/docs/Web/CSS/Media_Queries/Using_media_queries)
 * [Responsive Design Media Queries-W3 Schools](https://www.w3schools.com/css/css_rwd_mediaqueries.asp)
 * [More Media Query Examples](https://www.w3schools.com/css/css3_mediaqueries_ex.asp)
