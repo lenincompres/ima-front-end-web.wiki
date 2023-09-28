@@ -15,6 +15,7 @@
 * [CSS Tricks - Set Page Background to a Full Image](http://css-tricks.com/perfect-full-page-background-image/)
 * [Little CSS Stuff Newcomers Get Confused ABout](http://css-tricks.com/little-css-stuff-newcomers-get-confused-about/)
 * [The Holy Grail of CSS Centering](http://webdesign.tutsplus.com/tutorials/the-holy-grail-of-css-centering--cms-22114)
+* [CSS Reset](https://meyerweb.com/eric/tools/css/reset/)
 Moodboards
 * [Moodboards for Websites, explained](https://www.smartbugmedia.com/blog/what-is-a-mood-board-and-how-can-it-influence-my-website-design)
 * [Pinterest Moodboard Example](https://www.pinterest.com/pin/331999803756049839/)
@@ -37,6 +38,7 @@ When you push your code for the first time from Github Desktop, make sure you un
     * Make sure buttons are large enough to tap
     * Use a larger font-size, no less than 16px
     * [Examples of Effective Mobile Website Design](https://www.impactbnd.com/examples-of-effective-mobile-website-design)
+    * [Media Queries CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_media_queries/Using_media_queries)
 * In-class challenge: Create a repository for your Craiglist Project. Create a media query for it.
 ## RESOURCES
 * [When to use Flexbox and when to use CSS Grid](https://blog.logrocket.com/css-flexbox-vs-css-grid/)
