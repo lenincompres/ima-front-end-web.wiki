@@ -35,7 +35,9 @@
   * [Assignment 1](https://docs.google.com/document/d/1aRpZgIcw5K-koOVhahnCy_rOBvxcn-Ra2Cb7urRqdkE/edit?usp=sharing)
   * [Assignment 2](https://docs.google.com/document/d/1j3Up1QVuHU8iz6_Oz_6aKWQx9Em4CwP_ByLniDmJp5g/edit?usp=sharing)
   * [Assignment 3](https://drive.google.com/drive/folders/1J4EKh0Xv1FEl_Cjh__jGkQmQalV9JwkY?usp=sharing)
-  * [Assigmnet 4](https://drive.google.com/drive/folders/1gCIRyZOwpBjhx4aDLkL1TrfQ8qdjchZL?usp=sharing)
+  * [Assigment 4](https://rrannah.github.io/)
+  * [Assigment 4 Learning Log](https://docs.google.com/document/d/13PIaAlSPBMC9zqRcxEYtH4KyN4C9EjbS88HLtCkHw-8/edit?usp=sharing)
+
 * Jennifer Qi
   * [coursicle](https://www.coursicle.com/)
   * [Assignment 1](https://drive.google.com/file/d/1LrxRXYCXTDoVzLl3PwHEUqJWcoYFimIf/view?usp=share_link) & [Inspiration Website](https://www.meteorshowers.org/view/Lyrids)
