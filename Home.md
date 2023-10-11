@@ -16,6 +16,7 @@
 * Kristopher Shi
   * [archive](https://archive.org/web/)
   * [BL0G](https://www.notion.so/Learning-Log-425730ed72324ac7b2b88fa99a688263?pvs=4)
+  * [Midterm Project](https://deluxe-crowd-4cf.notion.site/Midterm-Project-Homepage-for-101e-a8b714a2cae84eeb9f97343d273da6c6)
 * Jiwon Yu 
   * [balmingtiger](https://balmingtiger.com/)
   * [blog!!!!!!!!!!](https://www.notion.so/jiw0n/Front-End-Web-63c65c5c3bcb4428b8dd1c8303f00b7d?pvs=4)
