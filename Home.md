@@ -59,6 +59,7 @@
   * [Assignment 2](https://www.notion.so/Front-End-Web-Week-2-f2d824c8efd04a73b94368163d506f49?pvs=4)
   * [Assignment 3](https://brawny-lamb-f63.notion.site/Front-End-Web-Week3-9dd533093be74ea48cef8c6e065a42d6?pvs=4)
   * [Assignment 4](https://brawny-lamb-f63.notion.site/Front-End-Web-Week-4-7be2e5a872e44e8291004f8a6de2b134?pvs=4)
+  * [Midterm](https://brawny-lamb-f63.notion.site/Front-End-Web-Week-5-e541f98d45e2463d8b1a73960153dad0?pvs=4)
 * Zhaniya Korpebayeva
   * [radiooooo](https://radiooooo.com/)
   * [Learning Logs](https://docs.google.com/document/d/1sYw6Tg9lRlN5IA5TSVDouiP0YpoKtwqAgDTm6a7bpVg/edit?usp=sharing)
