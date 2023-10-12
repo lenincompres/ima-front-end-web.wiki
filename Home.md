@@ -67,7 +67,7 @@
 * Zhaniya Korpebayeva
   * [radiooooo](https://radiooooo.com/)
   * [Learning Logs](https://docs.google.com/document/d/1sYw6Tg9lRlN5IA5TSVDouiP0YpoKtwqAgDTm6a7bpVg/edit?usp=sharing)
-*[Midterm](https://github.com/Zhantik09/Midterm_FrontEnd-/tree/main/Midterm)
+  * [Midterm](https://github.com/Zhantik09/Midterm_FrontEnd-/tree/main/Midterm)
 * Alina Zeng
   * [apple](https://www.apple.com/mac-studio/)
   * [Learning Log](https://alinazeng.notion.site/Frontend-Web-558fa37c50fc430ba2bc4b72edaf21c5?pvs=4)
