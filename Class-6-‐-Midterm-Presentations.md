@@ -2,7 +2,7 @@
 Midterm Presentation Day!
 
 # Part 2
-Read and interact with this essay, [What is Code](https://www.bloomberg.com/graphics/2015-paul-ford-what-is-code/). 
+Read and interact with this essay, [What is Code](https://www.bloomberg.com/graphics/2015-paul-ford-what-is-code/#lets-begin). 
 
 ### HOMEWORK
 * Complete any remaining work needed based on the feedback you received in class and upload a FINAL version of your site for grading tomorrow.
