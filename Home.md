@@ -29,6 +29,7 @@
   * [blog 2](https://worried-decade-1de.notion.site/HW-2-1e472b5d905a4892aac9440af9deda26?pvs=4)
   * [blog 3](https://worried-decade-1de.notion.site/HW-3-96f1defb361143aab7778b6b28082b65?pvs=4)
   * [blog 4](https://worried-decade-1de.notion.site/HW4-82e8ed70ee4a443eab48e60081ec7a5a?pvs=4)
+  * [midterm](https://worried-decade-1de.notion.site/HW5-9542e46e120b44b6a681c611bfbeae84?pvs=4)
 * Aaron Zhan
   * [zhongguose](http://zhongguose.com/)
   * [HW#1](https://chipped-silica-619.notion.site/Week-1-9a553909ba104d56b8caac98dd18ccae?pvs=4)
