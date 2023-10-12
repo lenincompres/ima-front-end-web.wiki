@@ -57,7 +57,7 @@
 * Yuris Luo
   * [art.yale](https://www.art.yale.edu/)
   * [Learning Logs](https://vivid-cosmonaut-841.notion.site/Front-End-Web-Learning-Bolg-10b8020581dc4eacbf4442341ef97382?pvs=4)
-  * [Midterm](https://yl103334.github.io/MIDTERM1/)
+  * [Midterm（For documentation and repository click Learning logs](https://yl103334.github.io/MIDTERM1/)
 * Callie Qiu
   * [pixiv](https://www.pixiv.net/)
   * [Assignment 1](https://brawny-lamb-f63.notion.site/Front-End-Web-Week-1-6bc04d3f0cd049c69d9e08587fc430ef?pvs=4)
