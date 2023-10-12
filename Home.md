@@ -46,8 +46,9 @@
 
 * Jennifer Qi
   * [coursicle](https://www.coursicle.com/)
+  * [Learning Logs](https://docs.google.com/document/d/1KJFBxW9RLx0J_zkxUYDMf9xQQCtRfLdwgekwqwDnC4k/edit?usp=sharing)
   * [Assignment 1](https://drive.google.com/file/d/1LrxRXYCXTDoVzLl3PwHEUqJWcoYFimIf/view?usp=share_link) & [Inspiration Website](https://www.meteorshowers.org/view/Lyrids)
-  * [Assignment 2](https://www.notion.so/HW-2-6f7c03aaad7d44efb33cfdde5bde0025?pvs=4)
+  * [Assignment 2](https://drive.google.com/drive/folders/1TLH7th65Ni7cUZ8-oEhfuNDCwU1a4o0z?usp=share_link)
   * [Assignment 3](https://drive.google.com/drive/folders/1qZZ4IZGZQItA9EbUi47tEH_vIlZ6PEqR?usp=sharing)
   * [Assignment 4](https://www.notion.so/Front-End-Web-HW-6f7c03aaad7d44efb33cfdde5bde0025?pvs=4)
   * [Midterm Webpage](https://github.com/qirunjia/Midterm)
