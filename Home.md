@@ -14,6 +14,7 @@
 * Jasmine Fan
   * [slack](https://slack.com/)
   * [notion](https://www.notion.so/Front-End-Web-Learning-Log-Jasmine-Fan-dbf36538fe344a4d9bd62500d642acca)
+  * [Midterm](https://github.com/jasmine7310/Jasmine-Fan-Front-End-Web-Midterm)
 * Kristopher Shi
   * [archive](https://archive.org/web/)
   * [BL0G](https://www.notion.so/Learning-Log-425730ed72324ac7b2b88fa99a688263?pvs=4)
