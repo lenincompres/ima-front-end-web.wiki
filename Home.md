@@ -92,7 +92,7 @@
   * [Assignment 2](https://frontendwebjocelynwang.wordpress.com)
   * [Assignment 3+4](https://github.com/jw6439/assignment-3-4)  
 * [Assignment 3+4 learning log](https://wordpress.com/post/frontendwebjocelynwang.wordpress.com/17)
-  * [Midterm](https://github.com/jw6439/Front-end-Web)
+  * [Midterm](https://github.com/jw6439/Midterm)
  * [Midterm-learninglog](https://frontendwebjocelynwang.wordpress.com/2023/10/12/midterm/)
 * Chelsea Yang
   * [Learning Log](https://www.notion.so/Front-End-Web-a67a8673231c42c48e3a9c22a37a07eb?pvs=4)
