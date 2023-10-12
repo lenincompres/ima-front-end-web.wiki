@@ -43,8 +43,8 @@
   * [Assignment 3](https://drive.google.com/drive/folders/1J4EKh0Xv1FEl_Cjh__jGkQmQalV9JwkY?usp=sharing)
   * [Assigment 4](https://rrannah.github.io/)
   * [Assigment 4 Learning Log](https://docs.google.com/document/d/13PIaAlSPBMC9zqRcxEYtH4KyN4C9EjbS88HLtCkHw-8/edit?usp=sharing)
-  * [Midterm] https://rrannah.github.io/portfolio/
-  * [Week 5 Learning Log]
+  * [Midterm] (https://rrannah.github.io/portfolio/)
+  * [Week 5 Learning Log](https://docs.google.com/document/d/13PIaAlSPBMC9zqRcxEYtH4KyN4C9EjbS88HLtCkHw-8/edit?usp=sharing)
 * Jennifer Qi
   * [coursicle](https://www.coursicle.com/)
   * [Learning Logs](https://docs.google.com/document/d/1KJFBxW9RLx0J_zkxUYDMf9xQQCtRfLdwgekwqwDnC4k/edit?usp=sharing)
