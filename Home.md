@@ -33,7 +33,7 @@
   * [HW#2](https://chipped-silica-619.notion.site/Week-2-b2a0b12409d74779a43a1827786465e9?pvs=4)
   * [HW#3](https://chipped-silica-619.notion.site/Week-3-39c5e9ea5c51445ba290b9416a29521f?pvs=4)
   * [HW#4](https://chipped-silica-619.notion.site/Week-4-55bd460e7c0a4159833deefac46fedf4?pvs=4)
-  * [HW#5](https://chipped-silica-619.notion.site/Week-5-aed9a7e0e9e843daa136551a61df643d?pvs=4)
+  * [Midterm Project](https://chipped-silica-619.notion.site/Week-5-aed9a7e0e9e843daa136551a61df643d?pvs=4)
 * Anna Ren
   * [neuralzoo](https://neuralzoo.com/)
   * [Assignment 1](https://docs.google.com/document/d/1aRpZgIcw5K-koOVhahnCy_rOBvxcn-Ra2Cb7urRqdkE/edit?usp=sharing)
