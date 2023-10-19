@@ -12,8 +12,9 @@
   * [Learning Logs](https://www.notion.so/b0484d4994c542af937db143d0e55f35?v=087e9a11493b444f9f829788e947ef23&pvs=44)
   * [Midterm Project](https://github.com/SophiaSun615/front-end-web/tree/main/Ploglife)
 * Jasmine Fan
-  * [slack](https://slack.com/)
-  * [notion](https://www.notion.so/Front-End-Web-Learning-Log-Jasmine-Fan-dbf36538fe344a4d9bd62500d642acca)
+  * [Slack](https://slack.com/)
+  * [Learning Log PART 1](https://www.notion.so/Front-End-Web-Learning-Log-Jasmine-Fan-dbf36538fe344a4d9bd62500d642acca)
+  * [Learning Log PART 2](https://www.notion.so/Front-End-Web-Learning-Log-PART-2-Jasmine-Fan-bc7537ce1a2c4e6db1e374d1c463f3e0#e15bb39d24844c589dcee6b5b0d4a549)
   * [Midterm](https://github.com/jasmine7310/Jasmine-Fan-Front-End-Web-Midterm)
 * Kristopher Shi
   * [archive](https://archive.org/web/)
