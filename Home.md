@@ -21,7 +21,7 @@
   * [Midterm Project](https://deluxe-crowd-4cf.notion.site/Midterm-Project-Homepage-for-101e-a8b714a2cae84eeb9f97343d273da6c6)
 * Jiwon Yu 
   * [balmingtiger](https://balmingtiger.com/)
-  * [blog!!!!!!!!!!](https://www.notion.so/jiw0n/Front-End-Web-63c65c5c3bcb4428b8dd1c8303f00b7d?pvs=4)
+  * [blog!!!!!!!!!!](https://www.notion.so/jiw0n/Front-End-63c65c5c3bcb4428b8dd1c8303f00b7d)
   * [midterm](https://www.notion.so/jiw0n/Midterm-bc9d7e9272be435fa352688a0e6c0098)
 * Vicky Wang
   * [adobe](https://color.adobe.com/create/color-wheel)
