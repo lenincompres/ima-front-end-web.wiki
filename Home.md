@@ -49,6 +49,7 @@
   * [Assigment 4 Learning Log](https://docs.google.com/document/d/13PIaAlSPBMC9zqRcxEYtH4KyN4C9EjbS88HLtCkHw-8/edit?usp=sharing)
   * [Midterm](https://rrannah.github.io/portfolio/)
   * [Week 5 Learning Log](https://docs.google.com/document/d/13PIaAlSPBMC9zqRcxEYtH4KyN4C9EjbS88HLtCkHw-8/edit?usp=sharing)
+  * [Week 6 Learning Log](https://docs.google.com/document/d/1yUUbImuCYC8Hn5PpABRSXlSU7PA5EBgex18yh52TKMU/edit?usp=sharing)
 * Jennifer Qi
   * [coursicle](https://www.coursicle.com/)
   * [Learning Logs](https://docs.google.com/document/d/1KJFBxW9RLx0J_zkxUYDMf9xQQCtRfLdwgekwqwDnC4k/edit?usp=sharing)
