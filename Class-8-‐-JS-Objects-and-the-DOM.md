@@ -1,7 +1,7 @@
 # Part 1
 * Arrays, Functions & Objects
-  *[Sum](https://github.com/thejsway/thejsway/blob/master/manuscript/chapter07.md#sum-of-values)
-  *[Sum with range](https://eloquentjavascript.net/04_data.html#c_gV3XCKJAqj)
+  * [Sum](https://github.com/thejsway/thejsway/blob/master/manuscript/chapter07.md#sum-of-values)
+  * [Sum with range](https://eloquentjavascript.net/04_data.html#c_gV3XCKJAqj)
 * Object Oriented Programming
   * [Bank account as a class](https://github.com/thejsway/thejsway/blob/master/manuscript/chapter06.md#modeling-a-bank-account)
 
