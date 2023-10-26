@@ -3,10 +3,11 @@
   * [Sum](https://github.com/thejsway/thejsway/blob/master/manuscript/chapter07.md#sum-of-values)
   * [Sum with range](https://eloquentjavascript.net/04_data.html#c_gV3XCKJAqj)
 * Object Oriented Programming
-  * [Bank account as a class](https://github.com/thejsway/thejsway/blob/master/manuscript/chapter06.md#modeling-a-bank-account)
+  * [Introduction to Objects](https://codepen.io/Lenin-Compres/pen/gOqawQw)
 
 # Part 2
 * Object Oriented programming - OOP
+  * [Introduction to Classes](https://codepen.io/Lenin-Compres/pen/OJdyWrK)
 * HTML - JS scripts and the DOM
   * [Nodes: Parent, Children, Siblings](https://github.com/thejsway/thejsway/blob/master/manuscript/chapter13.md#web-page-structure)
   * NodeLists - document.body.childNodes
@@ -19,7 +20,6 @@
   * appendChild, replaceChild, insertBefore, insertAdjacent
   * Listening to events
     * [DOM Events](https://www.w3schools.com/jsref/dom_obj_event.asp)
-MadLibs
 
 ## HOMEWORK
 In [The Javascript Way](https://github.com/thejsway/thejsway)
