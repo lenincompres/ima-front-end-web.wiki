@@ -1,7 +1,7 @@
 # Part 1
 Learning Log presentations
 * OOP review and DOM modification in class exercise
-  * Deck of cards wepApp, follow along
+  * [Deck of cards wepApp](https://github.com/lenincompres/ima-front-end-web/tree/main/projects/cardDeck), follow along
 
 # Part 2
 * setTimeOut
@@ -10,8 +10,12 @@ Learning Log presentations
   * [What is an API?](https://medium.com/@perrysetgo/what-exactly-is-an-api-69f36968a41f)
   * fetch
 * In class Exercises
-  * [How Many People Are In Space Right Now?](http://api.open-notify.org/astros.json)
-  * [WikiSearch API](http://en.wikipedia.org/w/api.php?action=opensearch&format=json&search)
+  * How Many People Are In Space Right Now?
+    * [API URL](http://api.open-notify.org/astros.json)
+    * [weppApp exercise](https://github.com/lenincompres/ima-front-end-web/tree/main/projects/api/1-astros)
+  * Wikipedia search
+    * [API URL](http://en.wikipedia.org/w/api.php?action=opensearch&format=json&search=query)
+    * [weppApp exercise](https://github.com/lenincompres/ima-front-end-web/tree/main/projects/api/2-wikipedia)
 * Other API resources
   * [NY Times API](http://developer.nytimes.com/)
   * [15 fun API](https://medium.com/codex/15-fun-and-interesting-apis-to-use-for-your-next-coding-project-in-2022-86a4ff3a2742)
