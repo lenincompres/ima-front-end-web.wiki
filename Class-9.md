@@ -9,9 +9,10 @@ Learning Log presentations
   * [What is an API?](https://medium.com/@perrysetgo/what-exactly-is-an-api-69f36968a41f)
 * Fetch, async and await
 * In class Exercises
-  * [HowManyPeopleAreInSpaceRightNow?](http://api.open-notify.org/astros.json)
+  * [How Many People Are In Space Right Now?](http://api.open-notify.org/astros.json)
   * [WikiSearch API](http://en.wikipedia.org/w/api.php?action=opensearch&format=json&search)
   * [NY Times API](http://developer.nytimes.com/)
+  * [15 fun API](https://medium.com/codex/15-fun-and-interesting-apis-to-use-for-your-next-coding-project-in-2022-86a4ff3a2742)
   * [Google Fact Checker](https://developers.google.com/fact-check/tools/api)
 
 ## HOMEWORK
