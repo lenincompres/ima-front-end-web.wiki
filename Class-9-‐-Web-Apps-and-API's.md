@@ -1,5 +1,5 @@
 # Part 1
-Learning Log presentations
+Let's make a web app
 * OOP review and DOM modification in class exercise
   * [Deck of cards wepApp](https://github.com/lenincompres/ima-front-end-web/tree/main/projects/cardDeck), follow along
 
