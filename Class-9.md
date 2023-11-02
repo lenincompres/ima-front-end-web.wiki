@@ -4,13 +4,15 @@ Learning Log presentations
   * Deck of cards wepApp, follow along
 
 # Part 2
-* Fetch, async and await
+* setTimeOut
+* async and await
 * API's!
   * [What is an API?](https://medium.com/@perrysetgo/what-exactly-is-an-api-69f36968a41f)
-* Fetch, async and await
+  * fetch
 * In class Exercises
   * [How Many People Are In Space Right Now?](http://api.open-notify.org/astros.json)
   * [WikiSearch API](http://en.wikipedia.org/w/api.php?action=opensearch&format=json&search)
+* Other API resources
   * [NY Times API](http://developer.nytimes.com/)
   * [15 fun API](https://medium.com/codex/15-fun-and-interesting-apis-to-use-for-your-next-coding-project-in-2022-86a4ff3a2742)
   * [Google Fact Checker](https://developers.google.com/fact-check/tools/api)
