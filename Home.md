@@ -42,6 +42,7 @@
   * [Midterm Project](https://chipped-silica-619.notion.site/Week-5-aed9a7e0e9e843daa136551a61df643d?pvs=4)
   * [Midterm Reflection](https://chipped-silica-619.notion.site/Mid-term-Reflection-e6f972872ca54cb4a02e1c805dadbede?pvs=4)
   * [HW#7](https://chipped-silica-619.notion.site/Week-7-677cde6170b14b53a46dc774e48702c0?pvs=4)
+  * [HW#8](https://chipped-silica-619.notion.site/Week-8-03fab5e7725949f09a35f28765899e9c?pvs=4)
 * Anna Ren
   * [neuralzoo](https://neuralzoo.com/)
   * [Assignment 1](https://docs.google.com/document/d/1aRpZgIcw5K-koOVhahnCy_rOBvxcn-Ra2Cb7urRqdkE/edit?usp=sharing)
