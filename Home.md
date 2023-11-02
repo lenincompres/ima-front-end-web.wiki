@@ -65,6 +65,7 @@
   * [Assignment 4](https://www.notion.so/Front-End-Web-HW-6f7c03aaad7d44efb33cfdde5bde0025?pvs=4)
   * [Midterm Webpage](https://github.com/qirunjia/Midterm)
   * [Assignment 7](https://codepen.io/Jennifer-Qi/pen/QWYbKqO?editors=0011)
+  * [Assignment 8](https://github.com/qirunjia/Assignment8)[Exercise](https://codepen.io/Jennifer-Qi/pen/yLZaLMR)
 * Yuris Luo
   * [art.yale](https://www.art.yale.edu/)
   * [Learning Logs](https://vivid-cosmonaut-841.notion.site/Front-End-Web-Learning-Bolg-10b8020581dc4eacbf4442341ef97382?pvs=4)
