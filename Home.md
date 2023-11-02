@@ -95,6 +95,7 @@
   * [midterm](https://www.notion.so/midterm-project-cd974658211c4983824c1a4f3a7642ec)
   * [Blog 6](https://grave-savory-7e5.notion.site/self-assessment-440c88dcaf224d88af81e2d497392f89?pvs=4)
   * [Assignment 7](https://codepen.io/zozojvv/pen/dyaoByZ?editors=0010)
+  * [Assignment 8](https://github.com/zozojvv/front-end-web/tree/main/dom-exercise), [Assignment 8](https://codepen.io/zozojvv/pen/vYbXEBe?editors=0012)
 * Meggie Weinheimer
   * [adafruit](https://www.adafruit.com/category/37)
   * [class blog](https://pattern-lumber-a5e.notion.site/Front-End-Web-8705bed179544577ba0ac9a43441b0a7?pvs=4)
