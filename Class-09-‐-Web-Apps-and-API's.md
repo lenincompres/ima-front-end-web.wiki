@@ -2,6 +2,26 @@
 Let's make a web app
 * OOP review and DOM modification in class exercise
   * [Deck of cards wepApp](https://github.com/lenincompres/ima-front-end-web/tree/main/projects/cardDeck), follow along
+* This exercise covers:
+  * iterating through arrays
+    * for(... of ...)
+  * accessing DOM element
+    * defer, ids, appendChild
+    * content: innerHTML, innerText
+    * events: onclick
+    * classes: classList
+    * style: color
+  * object methods
+    * cardArray.sort()
+    * cardArray.slice()
+    * Math.random()
+  * classes
+    * constructor, methods: card.flip()
+    * static properties
+    * module, import
+    * properties: isFace
+  * waiting: setTimeOut
+  * asynchronous functions: async, wait
 
 # Part 2
 * setTimeOut
