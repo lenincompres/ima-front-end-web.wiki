@@ -8,5 +8,6 @@ More API
 * [Spotify](https://developer.spotify.com/)
 
 # Part 2
+* Final project proposal presentations
 
 ## Homework
