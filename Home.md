@@ -34,6 +34,7 @@
   * [blog 6](https://worried-decade-1de.notion.site/HW6-06e5cadac14f46abbaf6ec6382cc6803?pvs=4)
   * [blog 7](https://worried-decade-1de.notion.site/HW7-420e2fbcaedc4d61b21e8ea015940cbf?pvs=4)
   * [blog 8](https://worried-decade-1de.notion.site/HW8-92c25549aeba40998157d11598a1de23?pvs=4)
+  * [blog 9](https://worried-decade-1de.notion.site/HW9-e363797bc8fd499aa59526fdfae91a29?pvs=4)
 * Aaron Zhan
   * [zhongguose](http://zhongguose.com/)
   * [HW#1](https://chipped-silica-619.notion.site/Week-1-9a553909ba104d56b8caac98dd18ccae?pvs=4)
