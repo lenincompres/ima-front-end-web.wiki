@@ -6,8 +6,9 @@ Importing files and loading JSON files:
 More API
 * In class exercise:
   * [color palette App with colormind](https://github.com/lenincompres/ima-front-end-web/tree/main/projects/api/3-colormind)
-* [public-apis](https://github.com/public-apis/public-apis)
-* [Spotify](https://developer.spotify.com/)
+* More API resources
+  * [public-apis](https://github.com/public-apis/public-apis)
+  * [Spotify](https://developer.spotify.com/)
 
 # Part 2
 * Final project proposal presentations
