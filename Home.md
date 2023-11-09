@@ -120,6 +120,7 @@
  * [Assignment 6](https://frontendwebjocelynwang.wordpress.com/2023/10/19/assignment-6/)
  * [Assignment 7](https://wordpress.com/post/frontendwebjocelynwang.wordpress.com/40)
 * [Assignment 8](https://frontendwebjocelynwang.wordpress.com/2023/11/02/week-9/)
+* [Assignment 9](https://docs.google.com/presentation/d/1L57LmakvqRys6BPakZXWcWUlL2Vkldw77TOX8SfX4ec/edit?usp=sharing)
 * Chelsea Yang
   * [Learning Log](https://www.notion.so/Front-End-Web-a67a8673231c42c48e3a9c22a37a07eb?pvs=4)
 
