@@ -8,6 +8,7 @@
 # Part 2
 - Final Project updates
 - First view at React.js
+  - [Slides](https://docs.google.com/presentation/d/1aQNCj3VdbZ0y825Ghm2uSrGT3BGLA70XFIBNehwLWno/edit#slide=id.g29babf51088_0_25)
   - [CreateReactApp tutorial](https://www.taniarascia.com/getting-started-with-react/)
 
 ## Homework
