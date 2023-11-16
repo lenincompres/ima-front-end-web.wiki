@@ -2,7 +2,7 @@
 - More data sources (CSV)
   - [Data World](https://data.world/)
   - Parsing csv data
-- Extending the HTMLElement Class
+- [Custom HTML elements or extending the HTMLElement Class](https://developer.mozilla.org/en-US/docs/Web/API/Web_components/Using_custom_elements)
 - [DOM.js](https://github.com/lenincompres/DOM.js) This library allows us to modify the DOM and HTML elements using Javascript Object notation.
 - In class exercise:
   - [Generic Food App](https://github.com/lenincompres/ima-front-end-web/tree/main/projects/csv/1-food)
