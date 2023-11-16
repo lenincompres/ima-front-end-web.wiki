@@ -1,7 +1,7 @@
 # Part 1
 - More data sources (CSV)
   - [Data World](https://data.world/)
-  - Parsing csv data
+  - Parsing csv data into json (check the in class exercise)
 - [Custom HTML elements or extending the HTMLElement Class](https://developer.mozilla.org/en-US/docs/Web/API/Web_components/Using_custom_elements)
 - [DOM.js](https://github.com/lenincompres/DOM.js) This library allows us to modify the DOM and HTML elements using Javascript Object notation.
 - In class exercise:
