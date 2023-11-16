@@ -46,6 +46,7 @@
   * [HW#7](https://chipped-silica-619.notion.site/Week-7-677cde6170b14b53a46dc774e48702c0?pvs=4)
   * [HW#8](https://chipped-silica-619.notion.site/Week-8-03fab5e7725949f09a35f28765899e9c?pvs=4)
   * [HW#9](https://chipped-silica-619.notion.site/Week-9-cbd8eb37069d4c66b74c31935c8a3522?pvs=4)
+  * [API Exercise] (https://chipped-silica-619.notion.site/API-Exercise-d80e27817db7449bb5fbdf517a144378?pvs=4)
 * Anna Ren
   * [neuralzoo](https://neuralzoo.com/)
   * [Assignment 1](https://docs.google.com/document/d/1aRpZgIcw5K-koOVhahnCy_rOBvxcn-Ra2Cb7urRqdkE/edit?usp=sharing)
