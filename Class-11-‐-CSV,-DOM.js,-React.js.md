@@ -3,7 +3,9 @@
   - [Data World](https://data.world/)
   - Parsing csv data
 - Extending the HTMLElement Class
-- [DOM.js](https://github.com/lenincompres/DOM.js)
+- [DOM.js](https://github.com/lenincompres/DOM.js) This library allows us to modify the DOM and HTML elements using Javascript Object notation.
+- In class exercise:
+  - [Generic Food App](https://github.com/lenincompres/ima-front-end-web/tree/main/projects/csv/1-food)
 
 # Part 2
 - Final Project updates
