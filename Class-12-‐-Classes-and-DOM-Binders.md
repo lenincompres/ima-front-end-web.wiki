@@ -55,6 +55,8 @@ class ClassName extends AnotherClass(){
 let myObject = new ClassName(val1, val2);
 ```
 
+Here is the live sample we make in class: [Generic Food App](https://github.com/lenincompres/ima-front-end-web/tree/main/projects/csv/1-food)
+
 # Part 2
 DOM Binders
 
