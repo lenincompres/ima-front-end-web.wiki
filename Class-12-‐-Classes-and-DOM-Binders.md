@@ -55,4 +55,4 @@ DOM Binders
 ## Assignments
 * Work on your logs
 * Work on you finals
-* Get office hoours with Lenin or Ruby
+* Get office hours with Lenin or Ruby
