@@ -7,7 +7,7 @@ More on Classes
 
 class ClassName extends AnotherClass(){
 
-  // the contructor creates an object (or instantiates the class)
+  // The constructor creates an object (or instantiates the class)
   constructor(prop1 = "default1", prop2 = [], ...){
 
      // If the class extends another, you may call the super() method 
