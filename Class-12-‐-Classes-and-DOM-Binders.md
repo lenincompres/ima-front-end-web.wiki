@@ -43,7 +43,7 @@ class ClassName extends AnotherClass(){
   // Theres do not belong to the instantiated object but to the class
   static A_CONSTANT = "Some value that doesn't change";
 
-  static A_Method(){
+  static aStaticMethod(){
      console.log(ClassName.A_CONSTANT);
      ...
      /// static methods can only access static props of the class, not props of an instance
