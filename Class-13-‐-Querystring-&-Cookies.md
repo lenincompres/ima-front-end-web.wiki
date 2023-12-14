@@ -1,5 +1,5 @@
 # Part 1
-* The querystring
+* Querystring (URLSearchParams)
 * Cookies
 
 # Part 2
