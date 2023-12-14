@@ -100,6 +100,7 @@
   * [apple](https://www.apple.com/mac-studio/)
   * [Learning Log](https://alinazeng.notion.site/Frontend-Web-558fa37c50fc430ba2bc4b72edaf21c5?pvs=4)
   * [midterm(portfolio)](https://alinazeng.art/)
+  * [final] (https://eggwaffles.github.io/weather-app/)
 * Zoey Zhang
   * [pickerwheel](https://pickerwheel.com/)
   * [Blog 1](https://www.notion.so/Weekly-log-1-506d823ee6a94bcc997ce6a2aa1aaeff?pvs=4)
