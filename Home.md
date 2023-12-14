@@ -18,6 +18,8 @@
   * [Learning Log PART 2](https://www.notion.so/Front-End-Web-Learning-Log-PART-2-Jasmine-Fan-bc7537ce1a2c4e6db1e374d1c463f3e0#e15bb39d24844c589dcee6b5b0d4a549)
   * [Midterm](https://github.com/jasmine7310/Jasmine-Fan-Front-End-Web-Midterm)
   * [Final Website](https://jasmine7310.github.io/Butterfly-Effect-Website/)
+  * [Final Github](https://github.com/jasmine7310/Butterfly-Effect-Website)
+  * [Final Presentation](https://docs.google.com/presentation/d/1xL232nrEzlfowHJdVXyPocH96FYvAXCLAy80t1sgLQg/edit?usp=sharing)
 * Kristopher Shi
   * [archive](https://archive.org/web/)
   * [BL0G](https://www.notion.so/Learning-Log-425730ed72324ac7b2b88fa99a688263?pvs=4)
