@@ -24,6 +24,8 @@
   * [balmingtiger](https://balmingtiger.com/)
   * [blog!!!!!!!!!!](https://www.notion.so/jiw0n/Front-End-63c65c5c3bcb4428b8dd1c8303f00b7d)
   * [midterm](https://www.notion.so/jiw0n/Midterm-bc9d7e9272be435fa352688a0e6c0098)
+  * [final](https://jiwonyu1.github.io/final-website/index.html)
+
 * Vicky Wang
   * [adobe](https://color.adobe.com/create/color-wheel)
   * [blog 1](https://worried-decade-1de.notion.site/HW1-07562d3b034144cb9cb701d6c4efbd47?pvs=4)
