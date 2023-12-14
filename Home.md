@@ -110,6 +110,7 @@
   * [Assignment 7](https://codepen.io/zozojvv/pen/dyaoByZ?editors=0010)
   * [Assignment 8](https://github.com/zozojvv/front-end-web/tree/main/dom-exercise), [Assignment 8](https://codepen.io/zozojvv/pen/vYbXEBe?editors=0012)
   * [Assignment 9](https://github.com/zozojvv/front-end-web/tree/main/exercise/exercise2)
+  * [Final](https://github.com/zozojvv/front-end-web/tree/main/final)
 * Meggie Weinheimer
   * [adafruit](https://www.adafruit.com/category/37)
   * [class blog](https://pattern-lumber-a5e.notion.site/Front-End-Web-8705bed179544577ba0ac9a43441b0a7?pvs=4)
