@@ -72,6 +72,7 @@
   * [Assignment 7](https://codepen.io/Jennifer-Qi/pen/QWYbKqO?editors=0011)
   * [Assignment 8](https://github.com/qirunjia/Assignment8) & [Exercise](https://codepen.io/Jennifer-Qi/pen/yLZaLMR)
   * [Assignment 9](https://github.com/qirunjia/Assignment9)
+  * [Final Project](https://github.com/qirunjia/Final2)
 * Yuris Luo
   * [art.yale](https://www.art.yale.edu/)
   * [Learning Logs](https://vivid-cosmonaut-841.notion.site/Front-End-Web-Learning-Bolg-10b8020581dc4eacbf4442341ef97382?pvs=4)
