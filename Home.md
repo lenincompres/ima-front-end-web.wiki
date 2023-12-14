@@ -11,6 +11,7 @@
   * [flourish](https://flourish.studio/examples/)
   * [Learning Logs](https://www.notion.so/b0484d4994c542af937db143d0e55f35?v=087e9a11493b444f9f829788e947ef23&pvs=44)
   * [Midterm Project](https://github.com/SophiaSun615/front-end-web/tree/main/Ploglife)
+  * [Final Project](https://github.com/SophiaSun615/front-end-web/tree/main/Ploglife-final)
 * Jasmine Fan
   * [Slack](https://slack.com/)
   * [Learning Log PART 1](https://www.notion.so/Front-End-Web-Learning-Log-Jasmine-Fan-dbf36538fe344a4d9bd62500d642acca)
