@@ -60,6 +60,7 @@
   * [Week 7 Chapters 6&7](https://codepen.io/Anna-Ren/pen/gOqpExE)&[Week 7 Chapter 8](https://codepen.io/Anna-Ren/pen/bGzdJxr?editors=1111)&[Week 7 Learning Log](https://docs.google.com/document/d/1sPSgaLiWf4drMJVneJOBaOYln8-puH6MiEwF8OQqmHA/edit?usp=sharing)
   * [Week 8 Chapter 9 ](https://codepen.io/Anna-Ren/pen/ZEwBzwv?editors=0012) & [ Week 8 ](https://github.com/rrannah/FEW_Week8) & [ Week 8 Learning Log](https://docs.google.com/document/d/1Dko-EowhIYB5YUFRd01rjFQN2KUNc610VrzBFMjuF0A/edit?usp=sharing)
   * [Week 10 Learning log](https://docs.google.com/document/d/14bnlQWWjt71NHn88zl51g-OwLffTm8sfCZVuI_21hsE/edit?usp=sharing)
+  *[Final Project Learning Logs](https://docs.google.com/document/d/1uHZ3TGJI34vYjQ6DsIP5aGCfnU6ZGjxtYtrGUQOpWjY/edit?usp=sharing)
 * Jennifer Qi
   * [coursicle](https://www.coursicle.com/)
   * [Learning Logs](https://docs.google.com/document/d/1KJFBxW9RLx0J_zkxUYDMf9xQQCtRfLdwgekwqwDnC4k/edit?usp=sharing)
