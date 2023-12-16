@@ -129,16 +129,9 @@
   * [_**Homework**_](https://awake-caption-9d1.notion.site/Front-End-Web-3007a94c423b4cd3aa45acd051a40095?pvs=4) 
 * Jocelyn Wang
   * [ticketmaster](https://www.ticketmaster.com/)
-  * [Assignment 1](https://frontendwebjocelynwang.wordpress.com/2023/09/14/homework-1/)
-  * [Assignment 2](https://frontendwebjocelynwang.wordpress.com)
-  * [Assignment 3+4](https://github.com/jw6439/assignment-3-4)  
-  * [Assignment 3+4 learning log](https://wordpress.com/post/frontendwebjocelynwang.wordpress.com/17)
+  * [Learning Logs](https://docs.google.com/document/d/10mQDiBB5hBkbLGIn898tEv6_W74hZpUPIA852AhGurs/edit?usp=sharing)
   * [Midterm](https://github.com/jw6439/Midterm)
-  * [Midterm-learninglog](https://frontendwebjocelynwang.wordpress.com/2023/10/12/midterm/)
-  * [Assignment 6](https://frontendwebjocelynwang.wordpress.com/2023/10/19/assignment-6/)
-  * [Assignment 7](https://wordpress.com/post/frontendwebjocelynwang.wordpress.com/40)
-  * [Assignment 8](https://frontendwebjocelynwang.wordpress.com/2023/11/02/week-9/)
-  * [Assignment 9](https://docs.google.com/presentation/d/1L57LmakvqRys6BPakZXWcWUlL2Vkldw77TOX8SfX4ec/edit?usp=sharing)
+  * [Presentation](https://docs.google.com/presentation/d/1L57LmakvqRys6BPakZXWcWUlL2Vkldw77TOX8SfX4ec/edit?usp=sharing)
   * [Final](https://github.com/jw6439/Final)
 * Chelsea Yang
   * [Learning Log](https://www.notion.so/Front-End-Web-a67a8673231c42c48e3a9c22a37a07eb?pvs=4)
